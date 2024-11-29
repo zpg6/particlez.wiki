@@ -1,11 +1,3 @@
-
-
-
-
-
-
-## Examples
-
 #### Fall to Floor
 
 ```
